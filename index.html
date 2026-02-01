@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Survey Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form method="post">
+        <label for="your_name">Name</label>
+        <br>
+        <input name="your_name" id="your_name" type="text" required placeholder=" Enter your name">
+        <br>
+        <label for="your_email">Email</label>
+        <br>
+        <input type="email" name="your_email" id="your_email" required placeholder=" Enter your email">
+        <br>
+        <label for="your_age">Age</label>
+        <br>
+        <input type="text" name="your_age" id="your_age" required placeholder=" Enter your age">
+        <br>
+        <label for="role">Which option best describes you?</label>
+        <br>
+        <select name="role" id="role" required>
+            <option value="student">Student</option>
+            <option value="intern">Intern</option>
+            <option value="professional">Professional</option>
+            <option value="other">Other</option>
+        </select>
+        <br>
+        <label for="choice">Would you recommend GeeksforGeeks to a friend?</label>
+        <br>
+        <input type="radio" name="choice" id="choice1">Yes
+        <br>
+        <input type="radio" name="choice" id="choice2">No
+        <br>
+        <input type="radio" name="choice" id="choice3">Maybe
+        <br>
+        <label for="skills">Languages and Frameworks known <small>(Check all that apply)</small></label>
+        <br>
+        <input type="checkbox" name="skills" id="skills1">C
+        <br>
+        <input type="checkbox" name="skills" id="skills2">C++
+        <br>
+        <input type="checkbox" name="skills" id="skills3">C#
+        <br>
+        <input type="checkbox" name="skills" id="skills4">Java
+        <br>
+        <input type="checkbox" name="skills" id="skills5">Python
+        <br>
+        <input type="checkbox" name="skills" id="skills6">JavaScript
+        <br>
+        <input type="checkbox" name="skills" id="skills7">React
+        <br>
+        <input type="checkbox" name="skills" id="skills8">Angular
+        <br>
+        <input type="checkbox" name="skills" id="skills9">Django
+        <br>
+        <input type="checkbox" name="skills" id="skills10">Spring
+        <br>
+        <label for="message">Any comments or suggestions</label>
+        <br>
+        <textarea name="message" id="message" placeholder=" Enter your comment here"></textarea>
+        <br>
+        <input type="submit" value="Submit" id="submit">
+    </form>
+</body>
+</html>
